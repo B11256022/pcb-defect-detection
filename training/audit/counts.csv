@@ -1,0 +1,4 @@
+﻿split,images,boxes,open,short,mousebite,spur,spurious_copper,pin_hole
+train,800,5688,1059,852,1157,963,841,816
+val,200,1185,224,176,222,179,169,215
+test,500,3140,659,478,586,483,464,470
