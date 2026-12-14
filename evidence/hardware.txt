@@ -1,0 +1,5 @@
+Linux-6.6.159+-x86_64-with-glibc2.39
+x86_64
+model name	: Intel(R) Xeon(R) CPU @ 2.00GHz
+model name	: Intel(R) Xeon(R) CPU @ 2.00GHz
+2.14.1+cu130

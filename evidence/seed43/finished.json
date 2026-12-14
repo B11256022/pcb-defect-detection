@@ -1,0 +1,10 @@
+{
+  "seed": 43,
+  "smoke": false,
+  "seconds_this_session": 626.2422027829999,
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "ultralytics": "8.3.228",
+  "cv2": "4.14.0",
+  "device": "Tesla T4"
+}
