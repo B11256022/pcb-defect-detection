@@ -1,4 +1,9 @@
+# Streamlit Community Cloud: Python 3.12, CPU inference
+--extra-index-url https://download.pytorch.org/whl/cpu
 numpy==2.2.6
 opencv-python==4.12.0.88
 matplotlib==3.10.8
 streamlit==1.50.0
+torch==2.8.0+cpu
+torchvision==0.23.0+cpu
+ultralytics==8.3.228
