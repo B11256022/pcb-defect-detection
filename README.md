@@ -4,12 +4,18 @@
 
 ![DeepPCB 六類標註範例，非模型輸出](training/audit/classes.png)
 
+## 線上展示
+
+- [Streamlit 線上展示（V2 與 YOLOv8n）](https://npust-pcb-defect-detection.streamlit.app/)
+- 雲端展示使用 cloud-demo 分支與種子 42 權重，CPU 推論。若服務休眠，重新喚醒後再操作；本機可用 03_Demo.bat。
+- 單張展示結果與雲端耗時不等同於正式 500 張測試統計；未完成產線實測或五人試用。
+
 ## 查閱與重現
 
 本專案是數位影像處理課程的研究原型。DeepPCB 作者在 [README](https://github.com/tangsanli5201/DeepPCB) 指定資料集僅供研究使用。隨附範例僅用於教學研究展示。
 - 只看結果：下方表格及 [各種子實驗檔](evidence/) 可直接瀏覽，不需 GPU。
 - 核對數據：在專案根目錄以 Python 3 執行 `python verify.py` 及 `python verify_results.py`，檢查已存結果，並不重新訓練。
-- 操作系統：依下方 Windows 步驟啟動。YOLO 並排模式另需自行訓練並匯入權重。
+- 操作系統：依下方 Windows 步驟啟動。本機 YOLO 並排模式需匯入已訓練的權重；可由雲端直接操作。
 - 重跑模型：下載 [Colab 筆記本](training/PCB_YOLO_Colab.ipynb) 並使用 GPU。實驗設定見各種子 args.yaml。
 - [開發集重跑](reference/stage2_experiments/trainval_summary.csv) 包含期中 E1–E6 共 23 組設定。期末 E1–E4 分別為方法比較、消融、穩健性和錯誤分析。
 
@@ -79,7 +85,7 @@ python import_results.py PCB_YOLO_30e_v1_results.zip
 - python verify_results.py 可檢查各種子定位統計與平均值，不需要權重。
 - 已匯入種子 42 時，python bench_ui.py 可使用三張隨附測試影像量測 AppTest，結果寫入根目錄 ui.csv。原始紀錄在 evidence/ui.csv。此測試包括框架開銷，不含瀏覽器渲染。
 - 00041000 屬訓練集，僅示範平移校正。還原後若滑桿未同步，核對上方 dx 並手動歸零。正式雙方法比較請選 20085291、20085299 或 44000058。
-- 專案不含帳戶憑證、模型權重或完整資料集。請依各自的授權使用第三方元件。
+- main 分支不含帳戶憑證、模型權重或完整資料集；cloud-demo 分支另含正式 seed 42 的展示權重。請依各自的授權使用第三方元件。
 
 ## 評估範圍
 
